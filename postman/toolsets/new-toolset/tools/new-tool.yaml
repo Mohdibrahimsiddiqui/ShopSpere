@@ -1,0 +1,13 @@
+version: 1
+id: 1d214fef-dda6-4027-8603-ea376b51e4de
+name: new_tool
+description: ''
+inputSchema:
+  type: object
+  properties: {}
+implementation:
+  type: local-script
+  runtime: postman-sandbox
+  language: javascript
+  src: ./new-tool.js
+title: New tool
